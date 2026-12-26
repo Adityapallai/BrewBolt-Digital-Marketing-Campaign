@@ -1,0 +1,12 @@
+# BrewBolt brand identity
+- **Brand:** BrewBolt (fictional concept)
+- **Tagline:** Fuel Your Day
+- **Product:** 250 ml ready-to-drink cold coffee, Classic and Mocha
+- **Positioning:** An approachable, convenient coffee break for busy young adults.
+- **Logo:** Bold BREWBOLT wordmark paired with a lightning-bolt mark. Maintain clear space around the mark and use cream on dark espresso or espresso on cream.
+- **Palette:** Espresso #291812; Caramel #C56532; Cream #F7E7CE; warm white #FFF9EF.
+- **Type:** Bold modern sans serif for headlines; readable sans serif body copy.
+- **Voice:** Friendly, concise, energetic without making health, performance or nutrition claims.
+- **Imagery:** Soft warm light, chilled cans, ice and coffee beans. Packaging photograph is AI-generated concept art, not an actual product photograph.
+- **CTA:** Explore flavours / View trial pack.
+- **Price:** ₹99 per 250 ml can; any 3 cans for ₹269 (proposed offer, no checkout).
